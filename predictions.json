@@ -1,0 +1,716 @@
+{
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/2/DJI_20231129130145_0431.JPG": {
+        "mark": {
+            "x": 647.7535400390625,
+            "y": 2143.0523681640625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/jg3/DJI_20231129141742_0017.JPG": {
+        "mark": {
+            "x": 888.3498229980469,
+            "y": 2044.6195068359375
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/GCP12/DJI_20231129125400_0226.JPG": {
+        "mark": {
+            "x": 330.0338134765625,
+            "y": 1357.634765625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/22042006/DJI_20231129125223_0184.JPG": {
+        "mark": {
+            "x": 727.87451171875,
+            "y": 1349.5997314453125
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/28/DJI_20231129122736_0209.JPG": {
+        "mark": {
+            "x": 4038.6383056640625,
+            "y": 2323.4173583984375
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/230225gcp11/DJI_20231129114408_0533.JPG": {
+        "mark": {
+            "x": 1365.997314453125,
+            "y": 1211.6090087890625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/230830gcp2/DJI_20231129140515_0371.JPG": {
+        "mark": {
+            "x": 2955.0582275390625,
+            "y": 1632.4921875
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/230830gcp2/DJI_20231129140509_0368.JPG": {
+        "mark": {
+            "x": 3111.0247802734375,
+            "y": 255.7876434326172
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/230225gcp05/DJI_20231129115832_0206.JPG": {
+        "mark": {
+            "x": 906.3400573730469,
+            "y": 1224.7626953125
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/231129_CTD/231129_CTD_GDA94/21021511/DJI_20231129124916_0102.JPG": {
+        "mark": {
+            "x": 753.6583557128906,
+            "y": 1090.9967041015625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New city/Survey 1/49G64/DJI_20241107101132_0094.JPG": {
+        "mark": {
+            "x": 701.9365539550781,
+            "y": 213.6168441772461
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco Alathiyur Pudupalayam/MCDR 2024/GCP16/2_1_DJI_0836.JPG": {
+        "mark": {
+            "x": 1684.8234252929688,
+            "y": 2375.089111328125
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RAMCO Ariyalur RPM/MCDR_2023_dataset/SSCP-6E/4_DJI_0417.JPG": {
+        "mark": {
+            "x": 3798.8448486328125,
+            "y": 53.75094127655029
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_969/22fbcf0e2ef525b9eb57a2c3/GCP_15/DJI_20240430112354_0058_V.JPG": {
+        "mark": {
+            "x": 1398.448486328125,
+            "y": 1670.788330078125
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_969/944a16765d654a6035d4741d/PL41/12_DJI_0150 (3).JPG": {
+        "mark": {
+            "x": 3534.074951171875,
+            "y": 793.7859497070312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_969/6049942ed117a9a8a26a3e97/GCP15/14_DJI_0520.JPG": {
+        "mark": {
+            "x": 1215.8550415039062,
+            "y": 1305.6710815429688
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_969/7992c19c62b1982ee7b8493c/P_GCP_5A/DJI_20240507113417_0231_V.JPG": {
+        "mark": {
+            "x": 3418.25,
+            "y": 1459.4232177734375
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Deora Limestone Mine/MCDR_2024/GCP12A/DJI_20240419101518_0227.JPG": {
+        "mark": {
+            "x": 601.1942443847656,
+            "y": 2150.7562255859375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Rajashree Cement Limestone Mine/MCDR_2024/GCP47/23_DJI_0354 (3).JPG": {
+        "mark": {
+            "x": 388.6404266357422,
+            "y": 2526.2288818359375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Kovaya Limestone Mine/MCDR 2024/PGCP-39/35_1_DJI_0876.JPG": {
+        "mark": {
+            "x": 3214.0726318359375,
+            "y": 1271.9075317382812
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Maihar Ramasthan Plant II/Survey_1_dataset/GCP 33-1/21_DJI_0212.JPG": {
+        "mark": {
+            "x": 2356.577392578125,
+            "y": 253.40396118164062
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Arghat Limestone Mine/MCDR 2024/GCP-19/DJI_20240422085235_0055_V.JPG": {
+        "mark": {
+            "x": 2111.782470703125,
+            "y": 2823.662841796875
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Talli Bambhor Limestone Mine/MCDR_2023_dataset/8PL/2_DJI_0943.JPG": {
+        "mark": {
+            "x": 2499.430419921875,
+            "y": 226.5286636352539
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Bhadanpur Limestone Mine-01/MCDR_2024/GCP64/86_DJI_0679.JPG": {
+        "mark": {
+            "x": 1907.4867553710938,
+            "y": 2486.8316650390625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Global Mining Solutions/Survey 1/5/DJI_20241108140749_0084_V.JPG": {
+        "mark": {
+            "x": 1948.573486328125,
+            "y": 213.11669921875
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco JPM South Band/MCDR_2023_dataset/GCP-8/5_DJI_0552.JPG": {
+        "mark": {
+            "x": 1013.4595642089844,
+            "y": 1489.1568603515625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Vedanta GOA Bicholim/MCDR 2024/GCP26/26_5_DJI_0437.JPG": {
+        "mark": {
+            "x": 342.50596618652344,
+            "y": 1321.4632568359375
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Rawan Jhipan Limestone Mine/MCDR 2024/GCP40/DJI_20240426082128_0144_V.JPG": {
+        "mark": {
+            "x": 2184.6851806640625,
+            "y": 976.0320129394531
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RCML/Survey04/GCP1/DJI_20250429100744_0029_D.JPG": {
+        "mark": {
+            "x": 419.04014587402344,
+            "y": 1888.0750122070312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RCML/Survey03/Gcp9/DJI_20250328125328_0241_D.JPG": {
+        "mark": {
+            "x": 1226.2769165039062,
+            "y": 1714.0034790039062
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RCML/Survey 02/GCP16/DJI_20250228115733_0150_D.JPG": {
+        "mark": {
+            "x": 155.5808563232422,
+            "y": 560.63427734375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco JPM Ravirala/Mines_MCDR23_dataset/GCP-18/6_DJI_0275.JPG": {
+        "mark": {
+            "x": 668.8860473632812,
+            "y": 229.27880859375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco JPM Ravirala/Mines_MCDR23_dataset/GCP-15/6_DJI_0347.JPG": {
+        "mark": {
+            "x": 3189.4735107421875,
+            "y": 1270.960205078125
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Cleanmax Saraipalli/Saraipalli_Site1/GCP-3/DJI_20250131152548_0197_V.JPG": {
+        "mark": {
+            "x": 3159.9705810546875,
+            "y": 2178.008544921875
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/ADANI PEKB Chattisgharh/PEKB_FullArea/GCP 17/DJI_20240331143943_0104_mission4shali.JPG": {
+        "mark": {
+            "x": 2474.005859375,
+            "y": 276.4569091796875
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Kemerton/240222/XLGC1027 230823/DJI_20240222134540_0370.JPG": {
+        "mark": {
+            "x": 2514.427734375,
+            "y": 1970.6349487304688
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Borkhedi Nayagaon Limestone Mine/MCDR_2024/GCP14/DJI_20240430124606_0155_V.JPG": {
+        "mark": {
+            "x": 3838.382080078125,
+            "y": 995.5138549804688
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco JPM NB/JPM_NB3-MCDR23_dataset/GCP2/1_DJI_0660.JPG": {
+        "mark": {
+            "x": 643.8737182617188,
+            "y": 2134.7152099609375
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco JPM NB/JPM_NB-2-MCDR23_dataset/GCP-1/1_DJI_0495.JPG": {
+        "mark": {
+            "x": 1919.209716796875,
+            "y": 283.3170623779297
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Capital/New Capital/GCP14/100_0002_0160.JPG": {
+        "mark": {
+            "x": 1590.4349365234375,
+            "y": 2336.5589599609375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Blupine_Baloda/Survey 1/GCP8/DJI_20250128145324_0443_V.JPG": {
+        "mark": {
+            "x": 3460.4632568359375,
+            "y": 604.1658630371094
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Ramco Tadipatri KG Mines/MCDR-2024/GCP-07/6_1_DJI_0018.JPG": {
+        "mark": {
+            "x": 1771.748046875,
+            "y": 2456.669921875
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Sarai Block/March2025/GCP13/DJI_20250309105054_0216_D.JPG": {
+        "mark": {
+            "x": 656.2510375976562,
+            "y": 648.6167602539062
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Sarai Block/March2025/GCP19/DJI_20250311112016_0531_D.JPG": {
+        "mark": {
+            "x": 530.0013580322266,
+            "y": 1616.4007568359375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Sarai Block/March2025/GCP21/DJI_20250311133400_0498_D.JPG": {
+        "mark": {
+            "x": 751.6983947753906,
+            "y": 820.0188598632812
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Sarai Block/March2025/GCP33/DJI_20250310104834_0078_D.JPG": {
+        "mark": {
+            "x": 3673.860107421875,
+            "y": 884.5890502929688
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Radiance Karnataka-Korwar/Phase 2 Feb2025/GCP3/DJI_20250215160139_0206_V.JPG": {
+        "mark": {
+            "x": 1522.8577880859375,
+            "y": 2068.8035278320312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RAMCO RR NAGAR - PANDALGUDI/SIVARALPATTI_MCDR23_dataset/CP-16/13_DJI_0636.JPG": {
+        "mark": {
+            "x": 2563.4593505859375,
+            "y": 2557.8492431640625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/RAMCO RR NAGAR - PANDALGUDI/SIVARALPATTI_MCDR23_dataset/GCP-4/6_DJI_0006.JPG": {
+        "mark": {
+            "x": 2926.4464111328125,
+            "y": 1720.7570190429688
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Paraswani Limestone Mine/Dec-2024/GCP-63/DJI_20241219152151_0200_V.JPG": {
+        "mark": {
+            "x": 4036.621826171875,
+            "y": 1122.0367431640625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Talabira/Survey_02/GCP-13/DJI_20241104160637_0221_D.JPG": {
+        "mark": {
+            "x": 3473.2445068359375,
+            "y": 1193.0183715820312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Talabira/Survey_02/GCP-17/DJI_20241104141452_0386_D.JPG": {
+        "mark": {
+            "x": 2645.4737548828125,
+            "y": 1115.171630859375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Kukurdhi Limestone Mine/MCDR 2024_new_dataset/GCP7/DJI_20240414134501_0209_V.JPG": {
+        "mark": {
+            "x": 1581.8449096679688,
+            "y": 2738.568359375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Blupine Kutela CG/Survey 1/GCP1 09.01.25/DJI_20250109154236_0041_D.JPG": {
+        "mark": {
+            "x": 1035.3056945800781,
+            "y": 1313.4814453125
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani Jitpur Godda/Jitpur Proposed Road/GCP 10/2_DJI_0701.JPG": {
+        "mark": {
+            "x": 2279.946044921875,
+            "y": 2532.4967041015625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_966/5e2fce10a9ad9225f7651e7c/GCP153/DJI_20260206161701_0357_D.JPG": {
+        "mark": {
+            "x": 806.9599609375,
+            "y": 722.0788879394531
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_966/c7162191c7a7abc6c283856e/GCP108/DJI_20260211170426_0500_D.JPG": {
+        "mark": {
+            "x": 560.049072265625,
+            "y": 87.6410903930664
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_966/bbf7addb17e54c896668c517/GCP206/DJI_20260213170614_0525_D.JPG": {
+        "mark": {
+            "x": 2548.821044921875,
+            "y": 2931.988525390625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_966/bbf7addb17e54c896668c517/GCP206/DJI_20260213165609_0046_D.JPG": {
+        "mark": {
+            "x": 842.9870910644531,
+            "y": 1136.0199584960938
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Juniper Gujarat/Gujarat20-04-24/GCP3/DJI_20240420162131_0074_V.JPG": {
+        "mark": {
+            "x": 2660.96435546875,
+            "y": 1455.6939697265625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/1009/DJI_20250318150832_0148.JPG": {
+        "mark": {
+            "x": 1742.9203491210938,
+            "y": 1641.1527709960938
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/T1207/DJI_20250314102456_0033.JPG": {
+        "mark": {
+            "x": 840.7275695800781,
+            "y": 2331.480712890625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/T1130/DJI_20250315113055_0004.JPG": {
+        "mark": {
+            "x": 1532.3015747070312,
+            "y": 2480.9097900390625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/1373/DJI_20250315142640_0004.JPG": {
+        "mark": {
+            "x": 1603.7057495117188,
+            "y": 1680.114501953125
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/T1210/DJI_20250314150726_0041.JPG": {
+        "mark": {
+            "x": 1780.3513793945312,
+            "y": 469.2428283691406
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/T1251/DJI_20250315115327_0043.JPG": {
+        "mark": {
+            "x": 887.1136779785156,
+            "y": 2453.180908203125
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/1135/DJI_20250316140637_0005.JPG": {
+        "mark": {
+            "x": 2962.7496337890625,
+            "y": 1058.8617553710938
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-1/1175/DJI_20250316134257_0018.JPG": {
+        "mark": {
+            "x": 3679.22900390625,
+            "y": 1029.8203125
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/537/DJI_20250324115501_0050.JPG": {
+        "mark": {
+            "x": 367.15443420410156,
+            "y": 1797.015625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/g264p530/DJI_20250321124524_0078.JPG": {
+        "mark": {
+            "x": 3727.1187744140625,
+            "y": 522.6073150634766
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/g208p531/DJI_20250321130055_0092.JPG": {
+        "mark": {
+            "x": 3938.90234375,
+            "y": 1693.7980346679688
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/T174/DJI_20250323114702_0159.JPG": {
+        "mark": {
+            "x": 865.34375,
+            "y": 1630.8355712890625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/494/DJI_20250322104327_0049.JPG": {
+        "mark": {
+            "x": 1985.5859375,
+            "y": 779.9071350097656
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/494/DJI_20250322104333_0050.JPG": {
+        "mark": {
+            "x": 1025.7931823730469,
+            "y": 1900.087158203125
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/g54p728/DJI_20250319125545_0102.JPG": {
+        "mark": {
+            "x": 2333.9349365234375,
+            "y": 1464.93505859375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/g288p213/DJI_20250321105440_0046.JPG": {
+        "mark": {
+            "x": 659.828125,
+            "y": 676.708984375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Egypt-New Capital City/New_Capital_Phase3-Part-2/778/DJI_20250325102100_0098.JPG": {
+        "mark": {
+            "x": 3959.6319580078125,
+            "y": 2092.237060546875
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_973/73771e9859c2f24b34ebcd89/GCP-27/2_DJI_0287.JPG": {
+        "mark": {
+            "x": 1234.515869140625,
+            "y": 1151.9207153320312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_973/73771e9859c2f24b34ebcd89/GCP-2/20_DJI_0291.JPG": {
+        "mark": {
+            "x": 331.1656799316406,
+            "y": 523.8783111572266
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_973/05c309a944529e33fff17b3a/GCP-02/2_DJI_0849.JPG": {
+        "mark": {
+            "x": 1089.3200073242188,
+            "y": 1539.0886840820312
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_973/3acb022e0b74e99fe91dc7a8/GCP36/43_DJI_0124.JPG": {
+        "mark": {
+            "x": 2794.54052734375,
+            "y": 591.1823120117188
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani GP-III CG/Survey_04 29-Feb-2024/GCP 4/DJI_20240229163741_0220_D.JPG": {
+        "mark": {
+            "x": 1171.3623046875,
+            "y": 359.130615234375
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani GP-III CG/Mar_2025_Lidar/GCP-3/DJI_20250325123526_0571_D.JPG": {
+        "mark": {
+            "x": 1895.7503662109375,
+            "y": 829.2196350097656
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani GP-III CG/Survey_01_Dec23/GCP18/6_1_DJI_0699.JPG": {
+        "mark": {
+            "x": 1813.2367553710938,
+            "y": 485.70860290527344
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Adani GP-III CG/Survey_01_Dec23/GCP32/11_1_DJI_0994.JPG": {
+        "mark": {
+            "x": 2074.865478515625,
+            "y": 2292.35009765625
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Blupine Asalgaon/Survey_01/gcp4/DJI_20250405145250_0268_V.JPG": {
+        "mark": {
+            "x": 4010.3804931640625,
+            "y": 1906.166015625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/22042006/DJI_20231129125225_0185.JPG": {
+        "mark": {
+            "x": 1917.1937255859375,
+            "y": 1913.6652221679688
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/GCP9/DJI_20231129125417_0234.JPG": {
+        "mark": {
+            "x": 1368.919921875,
+            "y": 1889.0867309570312
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/30/DJI_20231129135332_0057.JPG": {
+        "mark": {
+            "x": 741.8135986328125,
+            "y": 621.3102416992188
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/30/DJI_20231129135330_0056.JPG": {
+        "mark": {
+            "x": 1600.9898681640625,
+            "y": 1274.2420043945312
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/230225gcp11/DJI_20231129114415_0536.JPG": {
+        "mark": {
+            "x": 3924.2960205078125,
+            "y": 1400.7881469726562
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/230225gcp11/DJI_20231129114408_0533.JPG": {
+        "mark": {
+            "x": 1949.0275268554688,
+            "y": 2498.245849609375
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/230225gcp05/DJI_20231129115834_0207.JPG": {
+        "mark": {
+            "x": 3227.1708984375,
+            "y": 1280.2713012695312
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/781170c2452dad2649460bc9/31/DJI_20231129125704_0306.JPG": {
+        "mark": {
+            "x": 2809.5806884765625,
+            "y": 1483.9697265625
+        },
+        "verified_shape": "Cross"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/d5a6293d1714fa6561e7a4cb/GCP36/20_DJI_0669 (4).JPG": {
+        "mark": {
+            "x": 2067.277099609375,
+            "y": 358.58265686035156
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/229ed1bb7dcbf5584a30ec00/GCP5/DJI_20260224131156_0766_D.JPG": {
+        "mark": {
+            "x": 2138.230224609375,
+            "y": 248.2345428466797
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/scout_971/eed783e11ed63df90bf91405/gcp5/8_DJI_20240307153339_0127_V.JPG": {
+        "mark": {
+            "x": 622.6904296875,
+            "y": 1993.4581909179688
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Hindalco/Survey10_Mar2024/GCP 5/DJI_20240317113432_0207_V.JPG": {
+        "mark": {
+            "x": 994.9808654785156,
+            "y": 2029.5370483398438
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Radiance Maharasthra Ganswangi/Full Area/gcp4/DJI_20241205110130_0177_V.JPG": {
+        "mark": {
+            "x": 3127.3912353515625,
+            "y": 2339.697265625
+        },
+        "verified_shape": "Square"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Radiance Maharasthra Ganswangi/Ganswangi-Excluded Area/GCP5/DJI_20241205102639_0091_V.JPG": {
+        "mark": {
+            "x": 1481.6394653320312,
+            "y": 1485.3878784179688
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Sitapuri Limestone Mine/MCDR_2024/GCP37_A/DJI_20240510165601_0027.JPG": {
+        "mark": {
+            "x": 2242.669677734375,
+            "y": 1788.0437622070312
+        },
+        "verified_shape": "L-Shape"
+    },
+    "/content/drive/MyDrive/GCP_Assignment_Datasets/test_dataset/Aditya Limestone Mine/Jan Survey 2025/GCP-15/DJI_20250126111931_0065_V.JPG": {
+        "mark": {
+            "x": 854.8893432617188,
+            "y": 1782.6853637695312
+        },
+        "verified_shape": "Square"
+    }
+}
